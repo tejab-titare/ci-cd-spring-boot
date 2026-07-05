@@ -12,6 +12,8 @@ import org.springframework.web.bind.annotation.RestController;
 public class WelcomeController {
 //https://github.com/tejab-titare/ci-cd-spring-boot.git
 
+    //52.65.244.151
+
     @GetMapping("/welcome")
     public ResponseEntity<String> welcome() {
 
