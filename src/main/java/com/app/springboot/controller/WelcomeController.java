@@ -15,6 +15,7 @@ public class WelcomeController {
     @GetMapping("/welcome")
     public ResponseEntity<String> welcome() {
 
-        return new ResponseEntity<>("Welcome to spring boot app !!", HttpStatus.OK);
+        return new ResponseEntity<>("Welcome to spring boot app with DOcker ci/cd automate by Aws EC2  !!", HttpStatus.OK);
+
     }
 }
